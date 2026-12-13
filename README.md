@@ -24,21 +24,16 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Ethereum Virtual Machine File System (EVMFS) manuals
+# Ur application store `pub` publishing program manuals
 
-The [Ethereum Virtual Machine File System](
-  https://github.com/themartiancompany/evmfs)
-(EVMFS) manuals.
-
-Includes manuals for the Bash and the Javascript
-[`evmfs.js`](
-  https://github.com/themartiancompany/evmfs.js)
-client.
+The [`pub`Ur application store publishing program](
+  https://github.com/themartiancompany/pub)
+manuals.
 
 You can browse the manuals in HTML on this
 repository's
 [Github Pages](
-  https://themartiancompany.github.io/evmfs-man).
+  https://themartiancompany.github.io/pub-man).
 
 ## Installation
 
@@ -50,33 +45,33 @@ make \
   install
 ```
 
-The tools have been published officially on the
-the uncensorable
+The `pub` program is part of the uncensorable
+and undeletable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`evmfs`.
+`pub`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
 so it can't possibly be taken down.
 
-To install it from there just type
+To upgrade the `pub` from `ur` just type
 
 ```bash
 ur \
-  evmfs
+  pub
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[evmfs-ur](
-  https://github.com/themartiancompany/evmfs-ur).
+[pub-ur](
+  https://github.com/themartiancompany/pub-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
-A package has also been released on NPM as `evm-wallet.js` and
+A package stub has also been released on NPM as `evm-wallet.js` and
 can be installed with
 
 ```bash

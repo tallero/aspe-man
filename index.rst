@@ -28,52 +28,80 @@
 
 
 ==============================================================================
-Ethereum Virtual Machine File System (EVMFS) reference clients manual pages
+Pub Ur publisher client reference manual pages
 ==============================================================================
 
-.. image:: https://raw.githubusercontent.com/themartiancompany/evmfs-data/b652049ea730193dcb0ea5f6dad56b97318352c0/evmfs-landscape.png
-   :alt: EVMFS logo
+.. image:: https://raw.githubusercontent.com/themartiancompany/ur-data/6e91ae9528911958fe859c8e99c214ee7fac0d40/ur-overlappin.png
+   :alt: Ur logo
    :width: 500px
    :align: center
+
 
 GNU Bash reference client manual
 ==================================
 
-.. [1]  `evmfs`_
-.. [2]  `evmfs-get`_
-.. [3]  `evmfs-publish`_
-.. [4]  `evmfs-status`_
+.. [1]  `pub`_
 
-
-Javascript reference client manual pages
-==========================================
-
-.. [5]  `evmfs.js`_
-.. [6]  `evmfs.js.ccget`_
-.. [7]  `evmfs.js.check`_
-.. [8]  `evmfs.js.get`_
-.. [9]  `evmfs.js.index`_
-.. [10]  `evmfs.js.lock`_
-.. [11]  `evmfs.js.publish`_
-.. [12]  `evmfs.js.publish.bulk`_
-.. [13]  `evmfs.js.verify`_
-
+        Reference utility to publish packages on the Ur,
+        the decentralized, distributed, uncensorable, undeletable
+        user repository and application store of Life and DogeOS.
 
 See also
 ============
 
-.. [14]  `EVMFS documentation`_
-.. [15]  `EVMFS Github git repository`_
+.. [2]  `ur`_
+
+        Ur reference client program.
+
+
+.. [3]  `aspe`_
+
+        Ur reference downloader client.
+
+
+.. [4]  `evmfs`_
+
+        Ethereum Virtual Machine File System reference client,
+        used by the 'pub' to write recipes undeletably.
+
+
+.. [5]  `evm-gpg`_
+
+        OpenPGP on Ethereum specification reference client,
+        used by the 'pub' to sign the recipes.
+
+
+.. [6]  `evm-contract-call`_
+
+        EVM Toolchain contract caller, used to interact
+        with the programs
+
+
+.. [7]  `Ur documentation`_
+
+        Ur uncensorable and undeletable application store
+        documentation.
+
+
+.. [8]  `LibEVM library`_
+
+        The 'pub' program is written using the library's
+        functions.
+
+
+.. [9]  `Pub Github git source code repository`_
+
 
 Bugs
 =======
 
-https://github.com/themartiancompany/evmfs/-/issues
+https://github.com/themartiancompany/pub/-/issues
 
 
 Copyright
 ============
 
 Copyright Pellegrino Prevete. AGPL-3.0.
+
 
 .. include:: variables.rst
