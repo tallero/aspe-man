@@ -15,7 +15,7 @@
      https://themartiancompany.github.io/ur-docs
 .. _LibEVM library:
      https://themartiancompany.github.io/libevm
-.. _Pub Github git repository:
+.. _Pub Github git source code repository:
      https://github.com/themartiancompany/pub
 .. _Documentation authors:
      insert.domain.here/AUTHORS.html
