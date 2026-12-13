@@ -17,3 +17,5 @@
      https://themartiancompany.github.io/libevm
 .. _Pub Github git repository:
      https://github.com/themartiancompany/pub
+.. _Documentation authors:
+     insert.domain.here/AUTHORS.html

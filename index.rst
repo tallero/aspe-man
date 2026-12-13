@@ -91,6 +91,7 @@ See also
 
 .. [9]  `Pub Github git source code repository`_
 
+.. [10]  `Documentation authors`_
 
 Bugs
 =======
