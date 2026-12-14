@@ -26,7 +26,7 @@
 
 # Ur application store `aspe` retrieval program manuals
 
-The [`pub` Ur application store retrieval program](
+The [`aspe` Ur application store retrieval program](
   https://github.com/themartiancompany/aspe)
 manuals.
 
