@@ -24,8 +24,8 @@
 #    along with this program.
 #    If not, see <https://www.gnu.org/licenses/>.
 
-_VERSION ?= 0.0.0.0.0.0.0.0.0.0.0.0.1.1
-_PROJECT=pub
+_VERSION ?= 1.1.1.1.1.1.1.1.1
+_PROJECT=aspe
 _MAN_DOMAIN ?= $(_PROJECT).man.humaninstrumentalityproject.org
 _GITHUB_NS ?= themartiancompany
 PREFIX ?= /usr/local
