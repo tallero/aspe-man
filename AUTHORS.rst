@@ -28,7 +28,7 @@
 
 
 ====================================================================================================================================
-Pub Ur reference publishing program tool documentation authors
+Aspe Ur reference retrieval program documentation authors
 ====================================================================================================================================
 
 * Pellegrino Prevete
@@ -43,6 +43,6 @@ Pub Ur reference publishing program tool documentation authors
   * e-mail: `truocolo@aol.com <mailto:truocolo@aol.com>`_
 
 
-The Ethereum Virtual Machine File System
+Aspe Ur retrieval program documentation
 is released under the terms of the
 GNU Affero General Public License version 3.
