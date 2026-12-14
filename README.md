@@ -24,9 +24,9 @@
 [comment]: <> (with this program.)
 [comment]: <> (If not, see <https://www.gnu.org/licenses/>.)
 
-# Ur application store `pub` publishing program manuals
+# Ur application store `aspe` retrieval program manuals
 
-The [`pub`Ur application store publishing program](
+The [`pub` Ur application store publishing program](
   https://github.com/themartiancompany/pub)
 manuals.
 

@@ -28,7 +28,7 @@
 
 
 ==============================================================================
-Pub Ur publisher client reference manual pages
+Aspe Ur publisher client reference manual pages
 ==============================================================================
 
 .. image:: https://raw.githubusercontent.com/themartiancompany/ur-data/6e91ae9528911958fe859c8e99c214ee7fac0d40/ur-overlappin.png
@@ -40,9 +40,9 @@ Pub Ur publisher client reference manual pages
 GNU Bash reference client manual
 ==================================
 
-.. [1]  `pub`_
+.. [1]  `aspe`_
 
-        Reference utility to publish packages on the Ur,
+        Reference program to retrieve packages sources from the Ur,
         the decentralized, distributed, uncensorable, undeletable
         user repository and application store of Life and DogeOS.
 
@@ -54,9 +54,9 @@ See also
         Ur reference client program.
 
 
-.. [3]  `aspe`_
+.. [3]  `pub`_
 
-        Ur reference downloader client.
+        Ur reference publishing tool program.
 
 
 .. [4]  `evmfs`_

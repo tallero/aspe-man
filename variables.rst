@@ -1,8 +1,8 @@
 .. |version| replace:: insert.version.here
-.. _pub:
-     insert.domain.here/pub.html
 .. _aspe:
-     https://github.com/themartiancompany/aspe
+     insert.domain-here/aspe.html
+.. _pub:
+     https://themartiancompany.github.io/pub-man/pub.html
 .. _ur:
      https://themartiancompany.github.io/ur-man/ur.html
 .. _evmfs:

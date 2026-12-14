@@ -30,9 +30,9 @@
 .. role:: command(strong)
 .. role:: subcommand(strong)
 
-=====
+=======
 pub
-=====
+=======
 
 -----------------------
 Ur publishing tool
