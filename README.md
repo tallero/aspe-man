@@ -26,14 +26,14 @@
 
 # Ur application store `aspe` retrieval program manuals
 
-The [`pub` Ur application store publishing program](
-  https://github.com/themartiancompany/pub)
+The [`pub` Ur application store retrieval program](
+  https://github.com/themartiancompany/aspe)
 manuals.
 
 You can browse the manuals in HTML on this
 repository's
 [Github Pages](
-  https://themartiancompany.github.io/pub-man).
+  https://themartiancompany.github.io/aspe-man).
 
 ## Installation
 
@@ -45,39 +45,42 @@ make \
   install
 ```
 
-The `pub` program is part of the uncensorable
+The `aspe` program is part of the uncensorable
 and undeletable
 [Ur](
   https://github.com/themartiancompany/ur)
 user repository and application store as
-`pub`.
+`aspe`.
 The source code is published on the
 [Ethereum Virtual Machine File System](
   https://github.com/themartiancompany/evmfs)
 so it can't possibly be taken down.
 
-To upgrade the `pub` from `ur` just type
+To upgrade `aspe` from `ur` just type
 
 ```bash
 ur \
-  pub
+  aspe
 ```
 
 A censorable HTTP Github mirror of the recipe published there,
 containing a full list of the software dependencies needed to run the
 tools is hosted on
-[pub-ur](
-  https://github.com/themartiancompany/pub-ur).
+[aspe-ur](
+  https://github.com/themartiancompany/aspe-ur).
 Be aware the mirror could go offline any time as Github and more
 in general all HTTP resources are inherently unstable and censorable.
 
-A package stub has also been released on NPM as `evm-wallet.js` and
-can be installed with
+A package stub has also been released on NPM as `asp-extended` which
+is published on
+[`aspe.js`](
+  https://github.com/themartiancompany/aspe.js)
+which can be installed with
 
 ```bash
 npm \
   install \
-    evmfs
+    asp-extended
 ```
 
 ## License
