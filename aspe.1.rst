@@ -213,17 +213,24 @@ See also
 
 :man:`ur`
 
+  Ur reference client program.
+
+
+:man:`pub`
+
+  Ur reference publishing tool program.
+
+
 :man:`evm-contract-call`
 
-:man:`evm-contract-deployment-address`
+:man:`libevm`
 
-:man:`evm-contract-deployments-dir`
+  Library used by the program to interact
+  with EVM networks.
 
-:man:`evm-contract-deployment-networks`
+:man:`libcrash-bash`
 
-:man:`evm-contract-deployment-versions`
-
-:man:`evm-contracts-abi-get`
+  Library used to write the program.
 
 :man:`evm-wallet`
 
