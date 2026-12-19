@@ -71,39 +71,39 @@ See also
         used by the 'pub' to sign the recipes.
 
 
-.. [5]  `evm-wallet`_
+.. [6]  `evm-wallet`_
 
         Ethereum Virtual Machine (EVM) compatible
         networks' cryptocurrency wallet, libEVM default.
 
 
-.. [6]  `evm-contract-call`_
+.. [7]  `evm-contract-call`_
 
         EVM Toolchain contract caller, used to interact
         with the programs
 
 
-.. [7]  `Ur documentation`_
+.. [8]  `Ur documentation`_
 
         Ur uncensorable and undeletable application store
         documentation.
 
 
-.. [8]  `LibEVM library`_
+.. [9]  `LibEVM library`_
 
         The 'aspe' program uses it to interact with EVM
         networks.
 
-.. [9]  `Crash Bash library documentation`_
+.. [10]  `Crash Bash library documentation`_
 
-        The 'aspe' program is written using the library's
-        functions.
-
-
-.. [10]  `Aspe Github git source code repository`_
+         The 'aspe' program is written using the library's
+         functions.
 
 
-.. [11]  `Documentation authors`_
+.. [11]  `Aspe Github git source code repository`_
+
+
+.. [12]  `Documentation authors`_
 
 Bugs
 =======
